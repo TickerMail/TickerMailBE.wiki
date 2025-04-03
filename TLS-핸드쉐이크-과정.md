@@ -25,7 +25,7 @@ TLS 핸드셰이크는 클라이언트와 서버가 연결을 시작할 때 서�
   - 서버 이름 (SNI, 예: `example.com`).
 - **인증서와 관련 있나요?**: 아직 아님. 이 단계는 연결 준비 단계입니다.
 
-```plaintext
+
 클라이언트: "안녕, example.com! TLS 1.3과 AES로 연결하고 싶어."
 2. 서버 헬로 (Server Hello)
 누가 응답하나요?: 서버.
@@ -137,12 +137,5 @@ sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid
 확인 방법
 서버가 어떤 인증서를 보내는지 확인하려면:
 
-bash
-
-접기
-
-자동 줄바꿈
-
-복사
 openssl s_client -connect example.com:443 -showcerts
 출력에서 인증서 체인 확인 가능.
